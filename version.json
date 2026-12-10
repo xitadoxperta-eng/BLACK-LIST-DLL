@@ -1,9 +1,10 @@
 {
-  "version": "2.0.0",
-  "disabled": false,
-  "mandatory": false,
-  "url": "",
-  "notes": "",
-  "message": "",
-  "dllSha256": "6fbb59ea2652cc2642964bfe9b4cb2127bbf85d3c451705a0d243eca7df68f11"
+    "version":  "1.0.0",
+    "disabled":  false,
+    "mandatory":  false,
+    "url":  "",
+    "notes":  "",
+    "message":  "",
+    "panelVersion":  "2.1",
+    "dllSha256":  "9a5f73c976310f1cf95cec615669d717fd2bd06ef9c1abe22116144df5388ea9"
 }
