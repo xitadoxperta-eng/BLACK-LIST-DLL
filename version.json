@@ -1,8 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "disabled": false,
   "mandatory": false,
   "url": "",
   "notes": "",
-  "message": ""
+  "message": "",
+  "dllSha256": "6fbb59ea2652cc2642964bfe9b4cb2127bbf85d3c451705a0d243eca7df68f11"
 }
